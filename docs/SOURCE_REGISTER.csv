@@ -1,0 +1,6 @@
+source_id,source_name,source_type,coverage_years,series,project_categories,repo_path,identified_records,official_source_url,access_date,processing_status,notes
+SRC-ANNUAL-2024-2025,2023-2025国社科立项课题.xlsx,Excel compilation,2024-2025,年度项目,一般项目;青年项目,data/raw/2024-2025/2023-2025国社科立项课题.xlsx,9573,,2026-12-06,needs_review,"批准号可识别为24前缀4746条和25前缀4827条；未识别23前缀；主表有重复表头/分段标题/空白扩展行；关键词列有大量#N/A"
+SRC-SPECIAL-2023-2025,2023-2025年国社科思政专项立项名单.xlsx,Excel compilation,2023-2025,高校思想政治理论课研究专项,重点项目;一般项目,data/raw/2023-2025/2023-2025年国社科思政专项立项名单.xlsx,542,,2026-12-06,needs_review,"批准号前缀对应23年171条、24年186条、25年185条；重点81条、一般461条"
+SRC-2026-KEY,2026年国家社会科学基金重点项目立项名单.pdf,PDF official list,2026,年度项目,重点项目,data/raw/2026/2026年国家社会科学基金重点项目立项名单.pdf,444,,2026-12-06,needs_review,"名单末尾序号444；原表未提供批准号，导入时保留PDF页码和序号"
+SRC-2026-YOUTH,2026年国家社会科学基金青年项目立项名单.pdf,PDF official list,2026,年度项目,青年项目,data/raw/2026/2026年国家社会科学基金青年项目立项名单.pdf,2350,,2026-12-06,needs_review,"名单末尾序号2350；原表未提供批准号，导入时保留PDF页码和序号"
+SRC-2026-GENERAL,2026年国家社会科学基金一般项目立项名单.pdf,PDF official list,2026,年度项目,一般项目,data/raw/2026/2026年国家社会科学基金一般项目立项名单.pdf,2705,,2026-12-06,needs_review,"名单末尾序号2705；原表未提供批准号，导入时保留PDF页码和序号"
